@@ -1,0 +1,89 @@
+@font-face {
+    font-family: Manrope;
+    font-weight: 800;
+    font-style: normal;
+    src: local("Manrope"),
+        url("../fonts/Manrope/Manrope-ExtraBold.woff2") format('woff2'),
+        url("../fonts/Manrope/Manrope-ExtraBold.woff") format('woff'),
+        url("../fonts/Manrope/Manrope-ExtraBold.eot") format('eot');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Manrope;
+    font-weight: 700;
+    font-style: normal;
+    src: local("Manrope"),
+        url("../fonts/Manrope/Manrope-Bold.woff2") format('woff2'),
+        url("../fonts/Manrope/Manrope-Bold.woff") format('woff'),
+        url("../fonts/Manrope/Manrope-Bold.eot") format('eot');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Manrope;
+    font-weight: 600;
+    font-style: normal;
+    src: local("Manrope"),
+        url("../fonts/Manrope/Manrope-SemiBold.woff2") format('woff2'),
+        url("../fonts/Manrope/Manrope-SemiBold.woff") format('woff'),
+        url("../fonts/Manrope/Manrope-SemiBold.eot") format('eot');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Manrope;
+    font-weight: 500;
+    font-style: normal;
+    src: local("Manrope"),
+        url("../fonts/Manrope/Manrope-Medium.woff2") format('woff2'),
+        url("../fonts/Manrope/Manrope-Medium.woff") format('woff'),
+        url("../fonts/Manrope/Manrope-Medium.eot") format('eot');
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: Roboto;
+    font-weight: 800;
+    font-style: normal;
+    src: local("Roboto"),
+        url("../fonts/Roboto/Roboto-ExtraBold.woff2") format('woff2'),
+        url("../fonts/Roboto/Roboto-ExtraBold.woff") format('woff'),
+        url("../fonts/Roboto/Roboto-ExtraBold.eot") format('eot');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: normal;
+    src: local("Roboto"),
+        url("../fonts/Roboto/Roboto-Bold.woff2") format('woff2'),
+        url("../fonts/Roboto/Roboto-Bold.woff") format('woff'),
+        url("../fonts/Roboto/Roboto-Bold.eot") format('eot');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: normal;
+    src: local("Roboto"),
+        url("../fonts/Roboto/Roboto-SemiBold.woff2") format('woff2'),
+        url("../fonts/Roboto/Roboto-SemiBold.woff") format('woff'),
+        url("../fonts/Roboto/Roboto-SemiBold.eot") format('eot');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Roboto;
+    font-weight: 500;
+    font-style: normal;
+    src: local("Roboto"),
+        url("../fonts/Roboto/Roboto-Medium.woff2") format('woff2'),
+        url("../fonts/Roboto/Roboto-Medium.woff") format('woff'),
+        url("../fonts/Roboto/Roboto-Medium.eot") format('eot');
+    font-display: swap;
+}
+
